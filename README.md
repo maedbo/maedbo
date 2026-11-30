@@ -13,5 +13,3 @@ This is where I publish the tools I build on my own time. I build them the way I
 **Repos**
 
 - [ai-skills](https://github.com/maedbo/ai-skills): small Claude skills for real chores. Start with `parcels`, which turns a pile of carrier emails into one pickup card per relay point and uses "archived" as the only status.
-
-Looking for a VP / Director RevOps role in a 20 to 500 person scale-up, Paris or remote Europe.
